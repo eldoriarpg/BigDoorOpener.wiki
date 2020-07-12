@@ -28,4 +28,3 @@ Of course the plugin has full tab complete for every command.
   * Copy whole door settings from one door to another.
 * Rich Text information with direct edit, add and remove commands.
 * Define how long a door should be open before checking the state again.
-* 
