@@ -4,7 +4,7 @@ Welcome to the Big Doors Opener wiki!
 
 Big doors opener is an addon for [Big Doors](https://www.spigotmc.org/resources/big-doors.58669/).
 
-Big doors opener allows you to open doors based on conditions. These conditions can be items, which the player needs to activate at a specific block or just hold it in its hand. Or you can open a door when a player is near ot or inside a specific region. You can also open a door based on a player permission, world time or the weather.
+Big doors opener allows you to open doors based on conditions. These conditions can be items, which the player needs to activate at a specific block or just hold it in its hand. Or you can open a door when a player is near it or inside a specific region. You can also open a door based on a player permission, world time or the weather.
 
 See the [Getting Started Guide](Getting-Started) for a short introduction.
 
