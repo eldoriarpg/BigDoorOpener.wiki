@@ -1,4 +1,3 @@
-# Migration from V1 to V2
 When migration to V2 you should keep some things in mind.
 
 V2 is a nearly complete rewrite.  
