@@ -9,5 +9,5 @@ You can now force timed doors to always keep their state. This is `false` per de
 With the new version evaluators were introduced. These are used to evaluate the state of your door by checking the condition with a `AND` or `OR` operator between the booleans. Per default this will be an or. So if you have two conditions on a door like `permission` and `timed` the door will open when a player has this permission or the time signals a open state.
 
 In v2 a lot of new messages were added and some already added messages were changed.  
-I highly recommend to **delete your message files **and let the plugin create new ones.
+I highly recommend to **delete your message files** and let the plugin create new ones.
 
