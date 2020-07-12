@@ -1,0 +1,47 @@
+Thank you for using BigDoorOpener.
+
+With this plugin you can open doors under many conditions and even combine them.
+
+# Installation
+To use BDO simply drop it in your plugin folder.
+Make sure that you have [BigDoors](https://www.spigotmc.org/resources/big-doors.58669/) installed as well.
+Optinally you can also use World guard 7.0+ for a special region condition.
+
+# Configuration
+Configuration is fairly easy. You may want to change the language. I recommend to set the other entries on their default values.
+```yaml
+# dont touch it or at least dont complain when everything burns.
+version: 1
+# Get a simple notify, when a new build is available. Keeping this enabled is highly recommended
+checkUpdates: true
+# The refresh rate of the door state
+refreshRate: 20
+# Your desired language
+language: en_US
+# The refresh rate of time changes in ticks. 1 sec = 20 ticks. Thats the innterval a door state is checked.
+timedRefreshRate: 20
+# Help us improving this plugin by sending some anonymized metrics.
+enableMetrics: true
+# We save your doors. If it is empty you should change this :P
+doors:
+```
+
+You may also want to set the [Permissions](Permissions)
+
+# Creating your first Donditional Door
+Please have a look at the [Command Sheet](Commands) for further command usage.
+
+The command has full tab complete support. It will always suggest your next action.
+
+To create a door you have to decide which [condition](Conditions) you want to use.
+Some conditions are combined to a group some are not. You can choose one condition for every group. You can not use two item conditions on one door for example.
+
+When you use the `bdo setCondition <doorId> <condition> <condition values>` command to add the condition to the door.  
+And thats it you have created you first conditional door.
+
+The door you created has a `OR` [evaluator](Evaluator). Maybe you want to change this with the `bdo setEvaluator <doorId> <evaluator type> <args>` command.
+
+When you want to reuse settings of a door you can use the `bdo cloneDoor <source> <target>` command to copy all settings of a door to another. When you want to only copy the conditions use the `bdo copyConditions <source> <target> [condition]` command.
+
+Sometimes it may happen that the door should stay open a while when opened. You can use the `bdo stayOpen <doorId> <seconds>` command to set the amount of seconds the door will be open. The includes the time the door needs to open. So 1 seconds would result in a direct close likely.
+
