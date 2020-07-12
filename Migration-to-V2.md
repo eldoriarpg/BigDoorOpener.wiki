@@ -1,7 +1,7 @@
 When migration to V2 you should keep some things in mind.
 
 V2 is a nearly complete rewrite.  
-While **your config file will be migrated to the new door types automaticaly **we set some default values which you might want to change.
+While **your config file will be migrated to the new door types automaticaly** we set some default values which you might want to change.
 **Note: DO NOT CHANGE ANYTHING IN THE CONFIG BY YOURSELF.**
 
 You can now force timed doors to always keep their state. This is `false` per default. This should keep the current behaviour you already have, but maybe you want to consider to change this.
