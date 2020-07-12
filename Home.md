@@ -22,6 +22,7 @@ Of course the plugin has full tab complete for every command.
   * checking a permission.
   * current world time.
   * current world weather.
+* Combine conditions to define when a door should be open
 * Custom javascript based condition managing. Define by yourself when a door should be open or use the pre defined evaluator settings.
 * Easy to manage larger number of doors.
   * Copy conditions from one door to another.
