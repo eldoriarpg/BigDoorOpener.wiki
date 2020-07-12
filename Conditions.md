@@ -4,7 +4,7 @@ Please see [Evaluator](Evaluator) for further information how the plugin determi
 
 A door can have a condition of each condition group. Currently the plugin has 5 condition groups with 1 to 4 conditions.
 
-## Item Conditions
+## Item Conditions Group
 Item conditions requires the player to have a key item.  
 The key items can be consumed to open the door. The item will only be consumed, when the door opens. E.g. The item will not be consumed when the player has the item but is not in the range of the door.  
 The item similarity is determined by its type and meta. Meta means e.g. name, lore, enchantments.
@@ -24,7 +24,7 @@ Its highly recommend to combine this with another condition like proximity or re
 This condition will open when the player has the item in his inventory.  
 Its highly recommend to combine this with another condition like proximity or region.
 
-## Location Condition
+## Location Condition Group
 Location conditions require the player to be at a specific point in the world.
 
 ### Region
