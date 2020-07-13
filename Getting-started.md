@@ -12,17 +12,20 @@ Configuration is fairly easy. You may want to change the language. I recommend t
 ```yaml
 # Dont touch it or at least dont complain when everything burns.
 version: 1
-# Get a simple notify, when a new build is available. Keeping this enabled is highly recommended
+# Get a simple notify, when a new build is available. Keeping this enabled is highly recommended.
 checkUpdates: true
-# The refresh rate of the door state. 1 sec = 20 ticks
+# The refresh rate of the door state. 1 sec = 20 ticks.
+# This means a refresh rate of 20 would result in a state update every second.
+# That should be perfectly fine, unless you have thousands of doors.
+# The amount of doors updated every tick will be  doorAmount / refresh rate or at least one.
 refreshRate: 20
 # Your desired language.
 language: en_US
 # Send anonymized metrics to bStats.
 # With enabling this you allow me to see which features are used. It also motivated me to develop this plugin further.
-# It also helps me to decide which feature should getting and update.
+# It also helps me to decide which feature should get an update.
 enableMetrics: true
-# We save your doors. If it is empty you should change this :P
+# We save your doors here. If it is empty you should change this :P
 doors:
 ```
 
