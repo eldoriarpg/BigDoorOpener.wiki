@@ -11,6 +11,8 @@ Optinally you can also use World guard 7.0+ for a special region condition.
 Configuration is fairly easy. You may want to change the language. I recommend to set the other entries on their default values.
 ```yaml
 # Dont touch it or at least dont complain when everything burns.
+# No version = 1.x
+# version 1 = 2.x
 version: 1
 # Get a simple notify, when a new build is available. Keeping this enabled is highly recommended.
 checkUpdates: true
