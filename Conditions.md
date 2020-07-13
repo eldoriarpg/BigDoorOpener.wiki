@@ -9,8 +9,17 @@ Item conditions requires the player to have a key item.
 The key items can be consumed to open the door. The item will only be consumed, when the door opens. E.g. The item will not be consumed when the player has the item but is not in the range of the door.  
 The item similarity is determined by its type and meta. Meta means e.g. name, lore, enchantments.
 
+When you create a item condition simply hold the item which will be required in your hand.
+
+All items conditions use the same arguments.
+
+Syntax: `<amount> <consumed>`
+* amount is the amount of items which will be needed to open the door
+* consumed indicates whether the items should be taken from the player when the door opens or not.
+
 ### Item Block
 This condition will open the door when the player clicks on a block with the key item.
+After creating this condition you will have to click on the block which should be the keyhole.
 
 ### Item Click
 This condition will open the door when the player makes any interaction with the key in its hand. E.g. Placing or clicking in the air.  
@@ -31,20 +40,37 @@ Location conditions require the player to be at a specific point in the world.
 The region condition requires the player to be inside a specific world guard region.  
 *Hint: You will need world guard for this...*
 
+Syntax: `<region name>`
+* region name is the name of the world guard region. The region has to be in the same world than the door.
+
 ### Proximity
 The proximity condition requires the player to be in a specific region around the door center.  
 The range can be defined in three dimensions and can have different sizes in x,y and z axis.  
 The form of the region can be elipsoid, cuboid or cylindrical.
 
+Syntax: `<dimensions> <form>`
+* dimensions can be entered by a number or a three dimensional vector.
+* form can be a elipsoid, cuboid or cylindrical form
+
 ## Permission
 The permission conditions requires the player to have a specific condition.  
 Its highly recommend to combine this with another condition like proximity or region.  
+
+Syntax: `<permission>`
+* permission is the permission the player needs that the door opens
 
 ## Time
 The time condition will open and close the door at specific times.  
 You can use the `force` parameter when you want, that the door closes in the closed time again, when the door was opened.
 
+Syntax: `<open time> <close time> [force state]`
+* open and close time are the times the door will open and close. These can be entered as ticks 0-24000 or as a time 0:00-23:59
+* force state is optional. If its true the door will try to keep the state. default is false.
+
 ## Weather
 The weather condition will open and close the door based on the weather.  
 You can use the `force` parameter when you want, that the door closes in the closed condition again, when the door was opened.  
 *Hint: The door will not close when it cant rain at the location. This is determined based on the biome and the height*
+
+Syntax: `<type>`
+* type is the weather type the door should be open
