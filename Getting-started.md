@@ -10,17 +10,17 @@ Optinally you can also use World guard 7.0+ for a special region condition.
 # Configuration
 Configuration is fairly easy. You may want to change the language. I recommend to set the other entries on their default values.
 ```yaml
-# dont touch it or at least dont complain when everything burns.
+# Dont touch it or at least dont complain when everything burns.
 version: 1
 # Get a simple notify, when a new build is available. Keeping this enabled is highly recommended
 checkUpdates: true
-# The refresh rate of the door state
+# The refresh rate of the door state. 1 sec = 20 ticks
 refreshRate: 20
-# Your desired language
+# Your desired language.
 language: en_US
-# The refresh rate of time changes in ticks. 1 sec = 20 ticks. Thats the innterval a door state is checked.
-timedRefreshRate: 20
-# Help us improving this plugin by sending some anonymized metrics.
+# Send anonymized metrics to bStats.
+# With enabling this you allow me to see which features are used. It also motivated me to develop this plugin further.
+# It also helps me to decide which feature should getting and update.
 enableMetrics: true
 # We save your doors. If it is empty you should change this :P
 doors:
