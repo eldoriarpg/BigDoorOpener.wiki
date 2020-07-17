@@ -48,9 +48,15 @@ The proximity condition requires the player to be in a specific region around th
 The range can be defined in three dimensions and can have different sizes in x,y and z axis.  
 The form of the region can be elipsoid, cuboid or cylindrical.
 
+The door center is defined by the plugin. So you just have to enter the size of the region around the door.
+
 Syntax: `<dimensions> <form>`
-* dimensions can be entered by a number or a three dimensional vector.
-* form can be a elipsoid, cuboid or cylindrical form
+* dimensions can be entered by a number or a three dimensional vector(x,y,z).
+* form can be a ellipsoid, cuboid or cylindrical form
+
+Example:
+A door should open when a player on x or z axis is in the range of 20 blocks and on the nearly same height than the door.
+`/bdo setCondition testDoor proximity 20,10,20 cuboid`
 
 ## Permission
 The permission conditions requires the player to have a specific condition.  
