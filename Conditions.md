@@ -80,3 +80,10 @@ You can use the `force` parameter when you want, that the door closes in the clo
 
 Syntax: `<type>`
 * type is the weather type the door should be open
+
+## Placeholder
+The placeholder condition uses placeholder values provided by the [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) to define the door state.  
+To use this condition you have to be familiar with the javascript syntax. See [Evaluator](Evaluator#custom) for a short introduction.
+I highly recommend to combine this condition with a location condition to reduce unneeded checks of placeholder values. This is ensured by an internal execution order of the conditions.
+
+Syntax: `<evaluator>`
