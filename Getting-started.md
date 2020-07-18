@@ -4,8 +4,11 @@ With this plugin you can open doors under many conditions and even combine them.
 
 # Installation
 To use BDO simply drop it in your plugin folder.
-Make sure that you have [BigDoors](https://www.spigotmc.org/resources/big-doors.58669/) installed as well.
-Optinally you can also use World guard 7.0+ for a special region condition.
+Make sure that you have [BigDoors](https://www.spigotmc.org/resources/big-doors.58669/) installed as well.  
+
+There are some third party apis which are also available. These can be installed as well (Optinal)
+* [World guard](https://dev.bukkit.org/projects/worldguard) 7.0+ for a special region condition.
+* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 
 # Configuration
 Configuration is fairly easy. You may want to change the language. I recommend to set the other entries on their default values.
