@@ -37,11 +37,16 @@ Its highly recommend to combine this with another condition like proximity or re
 Location conditions require the player to be at a specific point in the world.
 
 ### Region
+**This condition is only available with world guard 7+. Use simple region condition when you dont have world guard 7+.
 The region condition requires the player to be inside a specific world guard region.  
 *Hint: You will need world guard for this...*
 
 Syntax: `<region name>`
 * region name is the name of the world guard region. The region has to be in the same world than the door.
+
+### Simple Region
+The region condition requires the player to be inside a cuboid region.  
+After entering the condition you will be prompted to click on two blocks to define the region.
 
 ### Proximity
 The proximity condition requires the player to be in a specific region around the door center.  
