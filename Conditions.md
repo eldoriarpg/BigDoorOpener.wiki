@@ -1,3 +1,14 @@
+## Introduction
+The state of the door is defined by conditions and the evaluator.  
+A condition will be `true` when it is fulfilled. Some conditions will return a neutral state as a `null` value instead of false. This value is then used by a predefined Evaluator or a custom evaluator to define the door state. 
+
+The conditions are grouped into several groups. A door can have one condition of each group.
+
+When a door opens is controled by conditions. These can return a boolean value when checked or under specific circumstances a null value. This is important when dealing with custom evaluators.  
+Please see [Evaluator](Evaluator) for further information how the plugin determines the door state.
+
+You may use the `/bdo info <doorId>` command for a quick overview and easy adding, deleting and editing conditions.
+
 <!--ToC-->
 * [Item Conditions Group](#item-conditions-group)
   * [Item Block](#item-block)
@@ -13,16 +24,6 @@
 * [Weather](#weather)
 * [Placeholder](#placeholder)
 <!--/ToC-->
-## Introduction
-The state of the door is defined by conditions and the evaluator.  
-A condition will be `true` when it is fulfilled. Some conditions will return a neutral state as a `null` value instead of false. This value is then used by a predefined Evaluator or a custom evaluator to define the door state. 
-
-The conditions are grouped into several groups. A door can have one condition of each group.
-
-When a door opens is controled by conditions. These can return a boolean value when checked or under specific circumstances a null value. This is important when dealing with custom evaluators.  
-Please see [Evaluator](Evaluator) for further information how the plugin determines the door state.
-
-You may use the `/bdo info <doorId>` command for a quick overview and easy adding, deleting and editing conditions.
 
 ## Item Conditions Group
 Item conditions requires the player to have a key item.  
