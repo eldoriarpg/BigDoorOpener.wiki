@@ -1,8 +1,25 @@
+<!--ToC-->
+* [Item Conditions Group](#item-conditions-group)
+  * [Item Block](#item-block)
+  * [Item Click](#item-click)
+  * [Item Holding](#item-holding)
+  * [Item Owning](#item-owning)
+* [Location Condition Group](#location-condition-group)
+  * [Region](#region)
+  * [Simple Region](#simple-region)
+  * [Proximity](#proximity)
+* [Permission](#permission)
+* [Time](#time)
+* [Weather](#weather)
+* [Placeholder](#placeholder)
+<!--/ToC-->
+
 When a door opens is controled by conditions. These can return a boolean value when checked or under specific circumstances a null value. This is important when dealing with custom evaluators.
 
 Please see [Evaluator](Evaluator) for further information how the plugin determines the door state.
 
-A door can have a condition of each condition group. Currently the plugin has 5 condition groups with 1 to 4 conditions.
+A door can have a condition of each condition group. Currently the plugin has 6 condition groups with 1 to 4 conditions.  
+You may use the `/bdo info <doorId>` command for a quick overview and easy adding, deleting and editing conditions.
 
 ## Item Conditions Group
 Item conditions requires the player to have a key item.  
