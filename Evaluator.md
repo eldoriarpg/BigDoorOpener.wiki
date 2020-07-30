@@ -3,14 +3,20 @@ If a door is open or not is determined by a evaluator.
 The evaluator uses the [Conditions](Conditions) and combines their state which represents the door state.
 
 The plugin provides three evaluator types.
+### Base Evaluator
+These base evaluators are probably faster than the custom evaluator but provide just simple methods to combine conditions.
 
 ## OR
-The `OR` operator will open the door if one of the door conditions is true.
+The `OR` operator will open the door if one of the door conditions is true.  
 It uses only conditions which are set.
 
+Example: The item condition is true but the proximity condition is false the door will open.
+
 ## AND
-The `AND` operator will open the door if all of the door conditions are true.
+The `AND` operator will open the door if all of the door conditions are true.  
 It uses only conditions which are set.
+
+Example: The item condition is true but the proximity condition is false the door will NOT open. The door will only open if the item contion and the proximity condition are fullfilled by one player.
 
 ## CUSTOM
 The custom evaluator is a bit more complex. It allows you to define your own boolean chain.  
