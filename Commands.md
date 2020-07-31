@@ -42,6 +42,7 @@ Change the evaluation method for door state.
 ### stayOpen
 `stayOpen <doorId> <seconds>`  
 Set the seconds a door will stay open when opened.
+*Notice: The amount of seconds is counted from the start of the opening. So if you set this to 10 and your door needs 10 seconds to open it will have no effect.*
 
 ### list
 `list`  
