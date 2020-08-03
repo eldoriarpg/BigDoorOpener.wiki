@@ -71,8 +71,8 @@ After entering the condition you will be prompted to click on two blocks to defi
 
 ### Proximity
 The proximity condition requires the player to be in a specific region around the door center.  
-The range can be defined in three dimensions and can have different sizes in x,y and z axis.  
-The form of the region can be elipsoid, cuboid or cylindrical.
+The range can be defined in three dimensions and can have different sizes in x,y and z axis. The best practise should be only positive numbers.  
+The form of the region can be elipsoid, cuboid or cylindrical.  
 
 The door center is defined by the plugin. So you just have to enter the size of the region around the door.
 
@@ -93,7 +93,7 @@ Syntax: `<permission>`
 
 ## Time
 The time condition will open and close the door at specific times.  
-You can use the `force` parameter when you want, that the door closes in the closed time again, when the door was opened.
+You can use the `force` parameter when you want, that the door closes in the closed time again, when the door was opened and vice versa.
 
 Syntax: `<open time> <close time> [force state]`
 * open and close time are the times the door will open and close. These can be entered as ticks 0-24000 or as a time 0:00-23:59
