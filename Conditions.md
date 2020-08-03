@@ -35,8 +35,8 @@ When you create a item condition simply hold the item which will be required in 
 All items conditions use the same arguments.
 
 Syntax: `<amount> <consumed>`
-* amount is the amount of items which will be needed to open the door
-* consumed indicates whether the items should be taken from the player when the door opens or not. The item will only be taken from one player if multiple player fulfill all conditions.
+* `amount` is the amount of items which will be needed to open the door.
+* `consumed` indicates whether the items should be taken from the player when the door opens or not. The item will only be taken from one player if multiple player fulfill all conditions. This will be false on default
 
 ### Item Block
 This condition will open the door when the player clicks on a block with the key item.
