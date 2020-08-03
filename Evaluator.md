@@ -4,7 +4,8 @@ The evaluator uses the [Conditions](Conditions) and combines their state which r
 
 The plugin provides three evaluator types.
 ### Base Evaluator
-These base evaluators are probably faster than the custom evaluator but provide just simple methods to combine conditions.
+These base evaluators are probably faster than the custom evaluator, but provide just simple methods to combine conditions.
+These take precedence and should be used if possible. They use a optimized evaluation order to reduce calcluation time.
 
 ## OR
 The `OR` operator will open the door if one of the door conditions is true.  
