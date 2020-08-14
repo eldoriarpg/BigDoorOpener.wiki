@@ -113,3 +113,8 @@ To use this condition you have to be familiar with the javascript syntax. See [E
 I highly recommend to combine this condition with a location condition to reduce unneeded checks of placeholder values. This is ensured by an internal execution order of the conditions.
 
 Syntax: `<evaluator>`
+
+## MythicMob
+The MythicMob condition will open a door when a mythic mob is killed. The mob is identified by its internal name. This is the same name which you use to spawn it. You will also have tab completion for this.
+
+Syntax: `<internal name>
