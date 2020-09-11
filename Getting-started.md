@@ -57,5 +57,4 @@ The door you created has a `OR` [evaluator](Evaluator). Maybe you want to change
 
 When you want to reuse settings of a door you can use the `bdo cloneDoor <source> <target>` command to copy all settings of a door to another. When you want to only copy the conditions use the `bdo copyConditions <source> <target> [condition]` command.
 
-Sometimes it may happen that the door should stay open a while when opened. You can use the `bdo stayOpen <doorId> <seconds>` command to set the amount of seconds the door will be open. The includes the time the door needs to open. So 1 seconds would result in a direct close likely.
-
+Sometimes it may happen that the door should stay open a while when opened. You can use the `bdo stayOpen <doorId> <seconds>` command to set the amount of seconds the door will be open.
