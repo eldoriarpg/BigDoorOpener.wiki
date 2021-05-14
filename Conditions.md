@@ -121,4 +121,4 @@ Syntax: `<evaluator>`
 ## MythicMob
 The MythicMob condition will open a door when a mythic mob is killed. The mob is identified by its internal name. This is the same name which you use to spawn it. You will also have tab completion for this.
 
-Syntax: `<internal name>
+Syntax: `<internal name>`
