@@ -5,10 +5,15 @@ For your own doors you can use the name as well.
 ### setCondition
 `setCondition <doorId> <condition> <conditionValues>`  
 Set a [condition](Conditions) for a door.
-Note: Conditions are combined in groups. A door can only have one condition of each group.
+Note: Conditions are combined in groups. This will remove all conditions of the same group.
+
+### addCondition
+`addCondition <doorId> <condition> <conditionValues>`  
+Set a [condition](Conditions) for a door.
+This allows you to add multiple conditions of the same group to the door.
 
 ### removeCondition 
-`removeCondition <doorId> <condition>`  
+`removeCondition <doorId> <condition> [condition id]`  
 Remove a [condition](Conditions) from a door.
 
 ### copyCondition
