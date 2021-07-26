@@ -22,7 +22,7 @@ A condition will be `true` when it is fulfilled. Some conditions will return a n
 
 The conditions are grouped into several groups. A door can have one condition of each group.
 
-When a door opens is controled by conditions. These can return a boolean value when checked or under specific circumstances a null value. This is important when dealing with custom evaluators.  
+When a door opens is controlled by conditions. These can return a boolean value when checked or under specific circumstances a null value. This is important when dealing with custom evaluators.  
 Please see [Evaluator](Evaluator) for further information how the plugin determines the door state.
 
 You may use the `/bdo info <doorId>` command for a quick overview and easy adding, deleting and editing conditions.
@@ -62,7 +62,7 @@ Its highly recommend to combine this with another condition like proximity or re
 Location conditions require the player to be at a specific point in the world.
 
 ### Region
-**This condition is only available with world guard 7+. Use simple region condition when you dont have world guard 7+.
+**This condition is only available with world guard 7+. Use simple region condition when you don't have world guard 7+.
 The region condition requires the player to be inside a specific world guard region.  
 *Hint: You will need world guard for this...*
 
@@ -75,8 +75,8 @@ After entering the condition you will be prompted to click on two blocks to defi
 
 ### Proximity
 The proximity condition requires the player to be in a specific region around the door center.  
-The range can be defined in three dimensions and can have different sizes in x,y and z axis. The best practise should be only positive numbers.  
-The form of the region can be elipsoid, cuboid or cylindrical.  
+The range can be defined in three dimensions and can have different sizes in x,y and z axis. The best practice should be only positive numbers.  
+The form of the region can be ellipsoid, cuboid or cylindrical.  
 
 The door center is defined by the plugin. So you just have to enter the size of the region around the door.
 
@@ -88,12 +88,24 @@ Example:
 A door should open when a player on x or z axis is in the range of 20 blocks and on the nearly same height than the door.
 `/bdo setCondition testDoor proximity 20,10,20 cuboid`
 
+### World location
+Each of the location permission also exist as world conditions. These require that just any player is inside the region and it does not require that a user which is in the location fulfills all other conditions.
+
 ## Permission
-The permission conditions requires the player to have a specific condition.  
+
+### Permission Node
+The `permNode` conditions requires the player to have a specific permission set by your permission plugin.  
 Its highly recommend to combine this with another condition like proximity or region.  
 
 Syntax: `<permission>`
-* permission is the permission the player needs that the door opens
+* permission is the permission the player needs that the door opens.
+
+### Door Permission
+The `doorPerm` conditions requires the player to have a specific access to a door. This is the access defined by big doors, which need the be the same or higher access level.  
+Its highly recommend to combine this with another condition like proximity or region.  
+
+Syntax: `<permission>`
+* permission is the permission the player needs that the door opens. Can be `owner`, `member` or `user`
 
 ## Time
 The time condition will open and close the door at specific times.  
